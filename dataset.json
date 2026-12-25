@@ -1,0 +1,1794 @@
+{
+ "entities": [
+  {
+   "canonical": "澜江智能",
+   "type": "company"
+  },
+  {
+   "canonical": "华兴智能",
+   "type": "company"
+  },
+  {
+   "canonical": "华星智能",
+   "type": "company"
+  },
+  {
+   "canonical": "明远科技",
+   "type": "company"
+  },
+  {
+   "canonical": "明源科技",
+   "type": "company"
+  },
+  {
+   "canonical": "星野半导体",
+   "type": "company"
+  },
+  {
+   "canonical": "云杉数据",
+   "type": "company"
+  },
+  {
+   "canonical": "青禾生物",
+   "type": "company"
+  },
+  {
+   "canonical": "望舒能源",
+   "type": "company"
+  },
+  {
+   "canonical": "栖凤物流",
+   "type": "company"
+  },
+  {
+   "canonical": "沧海机器人",
+   "type": "company"
+  },
+  {
+   "canonical": "白鹭航空",
+   "type": "company"
+  },
+  {
+   "canonical": "白鹭航运",
+   "type": "company"
+  },
+  {
+   "canonical": "松涛软件",
+   "type": "company"
+  },
+  {
+   "canonical": "锦书传媒",
+   "type": "company"
+  },
+  {
+   "canonical": "归朴农业",
+   "type": "company"
+  },
+  {
+   "canonical": "听澜医疗",
+   "type": "company"
+  },
+  {
+   "canonical": "照夜光电",
+   "type": "company"
+  },
+  {
+   "canonical": "临渊资本",
+   "type": "company"
+  },
+  {
+   "canonical": "既白设计",
+   "type": "company"
+  },
+  {
+   "canonical": "李建国",
+   "type": "person"
+  },
+  {
+   "canonical": "李建军",
+   "type": "person"
+  },
+  {
+   "canonical": "王晓明",
+   "type": "person"
+  },
+  {
+   "canonical": "王小明",
+   "type": "person"
+  },
+  {
+   "canonical": "张雪梅",
+   "type": "person"
+  },
+  {
+   "canonical": "刘子豪",
+   "type": "person"
+  },
+  {
+   "canonical": "陈思远",
+   "type": "person"
+  },
+  {
+   "canonical": "杨柳青",
+   "type": "person"
+  },
+  {
+   "canonical": "周文博",
+   "type": "person"
+  },
+  {
+   "canonical": "吴海燕",
+   "type": "person"
+  },
+  {
+   "canonical": "郑天宇",
+   "type": "person"
+  },
+  {
+   "canonical": "孙丽华",
+   "type": "person"
+  },
+  {
+   "canonical": "马俊杰",
+   "type": "person"
+  },
+  {
+   "canonical": "胡晓东",
+   "type": "person"
+  },
+  {
+   "canonical": "郭子睿",
+   "type": "person"
+  },
+  {
+   "canonical": "何佳怡",
+   "type": "person"
+  },
+  {
+   "canonical": "澜江大学",
+   "type": "org_place"
+  },
+  {
+   "canonical": "澜江学院",
+   "type": "org_place"
+  },
+  {
+   "canonical": "望舒理工大学",
+   "type": "org_place"
+  },
+  {
+   "canonical": "青禾市第一人民医院",
+   "type": "org_place"
+  },
+  {
+   "canonical": "沧海市",
+   "type": "org_place"
+  },
+  {
+   "canonical": "栖凤山风景区",
+   "type": "org_place"
+  },
+  {
+   "canonical": "松涛研究院",
+   "type": "org_place"
+  },
+  {
+   "canonical": "锦书出版社",
+   "type": "org_place"
+  },
+  {
+   "canonical": "归朴县",
+   "type": "org_place"
+  },
+  {
+   "canonical": "听澜湖",
+   "type": "org_place"
+  },
+  {
+   "canonical": "照夜塔",
+   "type": "org_place"
+  },
+  {
+   "canonical": "临渊港",
+   "type": "org_place"
+  },
+  {
+   "canonical": "既白美术馆",
+   "type": "org_place"
+  },
+  {
+   "canonical": "星野天文台",
+   "type": "org_place"
+  },
+  {
+   "canonical": "云杉国家森林公园",
+   "type": "org_place"
+  },
+  {
+   "canonical": "白鹭洲湿地公园",
+   "type": "org_place"
+  }
+ ],
+ "mentions": [
+  {
+   "text": "深圳澜江智能有限公司",
+   "entity": 0,
+   "variant": "full"
+  },
+  {
+   "text": "澜江智能有限公司",
+   "entity": 0,
+   "variant": "full"
+  },
+  {
+   "text": "澜江智能",
+   "entity": 0,
+   "variant": "short"
+  },
+  {
+   "text": "澜江",
+   "entity": 0,
+   "variant": "short"
+  },
+  {
+   "text": "澜江智能集团",
+   "entity": 0,
+   "variant": "suffix"
+  },
+  {
+   "text": "澜姜智能",
+   "entity": 0,
+   "variant": "typo"
+  },
+  {
+   "text": "LJZN",
+   "entity": 0,
+   "variant": "pinyin"
+  },
+  {
+   "text": "北京华兴智能有限公司",
+   "entity": 1,
+   "variant": "full"
+  },
+  {
+   "text": "华兴智能有限公司",
+   "entity": 1,
+   "variant": "full"
+  },
+  {
+   "text": "华兴智能",
+   "entity": 1,
+   "variant": "short"
+  },
+  {
+   "text": "华兴",
+   "entity": 1,
+   "variant": "short"
+  },
+  {
+   "text": "华兴智能集团",
+   "entity": 1,
+   "variant": "suffix"
+  },
+  {
+   "text": "华兴志能",
+   "entity": 1,
+   "variant": "typo"
+  },
+  {
+   "text": "HXZN",
+   "entity": 1,
+   "variant": "pinyin"
+  },
+  {
+   "text": "上海华星智能有限公司",
+   "entity": 2,
+   "variant": "full"
+  },
+  {
+   "text": "华星智能有限公司",
+   "entity": 2,
+   "variant": "full"
+  },
+  {
+   "text": "华星智能",
+   "entity": 2,
+   "variant": "short"
+  },
+  {
+   "text": "华星",
+   "entity": 2,
+   "variant": "short"
+  },
+  {
+   "text": "华星智能集团",
+   "entity": 2,
+   "variant": "suffix"
+  },
+  {
+   "text": "华星志能",
+   "entity": 2,
+   "variant": "typo"
+  },
+  {
+   "text": "HXZN",
+   "entity": 2,
+   "variant": "pinyin"
+  },
+  {
+   "text": "杭州明远科技有限公司",
+   "entity": 3,
+   "variant": "full"
+  },
+  {
+   "text": "明远科技有限公司",
+   "entity": 3,
+   "variant": "full"
+  },
+  {
+   "text": "明远科技",
+   "entity": 3,
+   "variant": "short"
+  },
+  {
+   "text": "明远",
+   "entity": 3,
+   "variant": "short"
+  },
+  {
+   "text": "明远科技集团",
+   "entity": 3,
+   "variant": "suffix"
+  },
+  {
+   "text": "明远科枝",
+   "entity": 3,
+   "variant": "typo"
+  },
+  {
+   "text": "MYKJ",
+   "entity": 3,
+   "variant": "pinyin"
+  },
+  {
+   "text": "南京明源科技有限公司",
+   "entity": 4,
+   "variant": "full"
+  },
+  {
+   "text": "明源科技有限公司",
+   "entity": 4,
+   "variant": "full"
+  },
+  {
+   "text": "明源科技",
+   "entity": 4,
+   "variant": "short"
+  },
+  {
+   "text": "明源",
+   "entity": 4,
+   "variant": "short"
+  },
+  {
+   "text": "明源科技集团",
+   "entity": 4,
+   "variant": "suffix"
+  },
+  {
+   "text": "明源科枝",
+   "entity": 4,
+   "variant": "typo"
+  },
+  {
+   "text": "MYKJ",
+   "entity": 4,
+   "variant": "pinyin"
+  },
+  {
+   "text": "苏州星野半导体有限公司",
+   "entity": 5,
+   "variant": "full"
+  },
+  {
+   "text": "星野半导体有限公司",
+   "entity": 5,
+   "variant": "full"
+  },
+  {
+   "text": "星野半导体",
+   "entity": 5,
+   "variant": "short"
+  },
+  {
+   "text": "星野",
+   "entity": 5,
+   "variant": "short"
+  },
+  {
+   "text": "星野半导体集团",
+   "entity": 5,
+   "variant": "suffix"
+  },
+  {
+   "text": "星野半导休",
+   "entity": 5,
+   "variant": "typo"
+  },
+  {
+   "text": "XYBDT",
+   "entity": 5,
+   "variant": "pinyin"
+  },
+  {
+   "text": "成都云杉数据有限公司",
+   "entity": 6,
+   "variant": "full"
+  },
+  {
+   "text": "云杉数据有限公司",
+   "entity": 6,
+   "variant": "full"
+  },
+  {
+   "text": "云杉数据",
+   "entity": 6,
+   "variant": "short"
+  },
+  {
+   "text": "云杉",
+   "entity": 6,
+   "variant": "short"
+  },
+  {
+   "text": "云杉数据集团",
+   "entity": 6,
+   "variant": "suffix"
+  },
+  {
+   "text": "云杉数剧",
+   "entity": 6,
+   "variant": "typo"
+  },
+  {
+   "text": "YSSJ",
+   "entity": 6,
+   "variant": "pinyin"
+  },
+  {
+   "text": "武汉青禾生物有限公司",
+   "entity": 7,
+   "variant": "full"
+  },
+  {
+   "text": "青禾生物有限公司",
+   "entity": 7,
+   "variant": "full"
+  },
+  {
+   "text": "青禾生物",
+   "entity": 7,
+   "variant": "short"
+  },
+  {
+   "text": "青禾",
+   "entity": 7,
+   "variant": "short"
+  },
+  {
+   "text": "青禾生物集团",
+   "entity": 7,
+   "variant": "suffix"
+  },
+  {
+   "text": "青禾生勿",
+   "entity": 7,
+   "variant": "typo"
+  },
+  {
+   "text": "QHSW",
+   "entity": 7,
+   "variant": "pinyin"
+  },
+  {
+   "text": "西安望舒能源有限公司",
+   "entity": 8,
+   "variant": "full"
+  },
+  {
+   "text": "望舒能源有限公司",
+   "entity": 8,
+   "variant": "full"
+  },
+  {
+   "text": "望舒能源",
+   "entity": 8,
+   "variant": "short"
+  },
+  {
+   "text": "望舒",
+   "entity": 8,
+   "variant": "short"
+  },
+  {
+   "text": "望舒能源集团",
+   "entity": 8,
+   "variant": "suffix"
+  },
+  {
+   "text": "望舒能原",
+   "entity": 8,
+   "variant": "typo"
+  },
+  {
+   "text": "WSNY",
+   "entity": 8,
+   "variant": "pinyin"
+  },
+  {
+   "text": "广州栖凤物流有限公司",
+   "entity": 9,
+   "variant": "full"
+  },
+  {
+   "text": "栖凤物流有限公司",
+   "entity": 9,
+   "variant": "full"
+  },
+  {
+   "text": "栖凤物流",
+   "entity": 9,
+   "variant": "short"
+  },
+  {
+   "text": "栖凤",
+   "entity": 9,
+   "variant": "short"
+  },
+  {
+   "text": "栖凤物流集团",
+   "entity": 9,
+   "variant": "suffix"
+  },
+  {
+   "text": "栖凤物留",
+   "entity": 9,
+   "variant": "typo"
+  },
+  {
+   "text": "QFWL",
+   "entity": 9,
+   "variant": "pinyin"
+  },
+  {
+   "text": "天津沧海机器人有限公司",
+   "entity": 10,
+   "variant": "full"
+  },
+  {
+   "text": "沧海机器人有限公司",
+   "entity": 10,
+   "variant": "full"
+  },
+  {
+   "text": "沧海机器人",
+   "entity": 10,
+   "variant": "short"
+  },
+  {
+   "text": "沧海",
+   "entity": 10,
+   "variant": "short"
+  },
+  {
+   "text": "沧海机器人集团",
+   "entity": 10,
+   "variant": "suffix"
+  },
+  {
+   "text": "沧海机器入",
+   "entity": 10,
+   "variant": "typo"
+  },
+  {
+   "text": "CHJQR",
+   "entity": 10,
+   "variant": "pinyin"
+  },
+  {
+   "text": "厦门白鹭航空有限公司",
+   "entity": 11,
+   "variant": "full"
+  },
+  {
+   "text": "白鹭航空有限公司",
+   "entity": 11,
+   "variant": "full"
+  },
+  {
+   "text": "白鹭航空",
+   "entity": 11,
+   "variant": "short"
+  },
+  {
+   "text": "白鹭",
+   "entity": 11,
+   "variant": "short"
+  },
+  {
+   "text": "白鹭航空集团",
+   "entity": 11,
+   "variant": "suffix"
+  },
+  {
+   "text": "白鹭航工",
+   "entity": 11,
+   "variant": "typo"
+  },
+  {
+   "text": "BLHK",
+   "entity": 11,
+   "variant": "pinyin"
+  },
+  {
+   "text": "宁波白鹭航运有限公司",
+   "entity": 12,
+   "variant": "full"
+  },
+  {
+   "text": "白鹭航运有限公司",
+   "entity": 12,
+   "variant": "full"
+  },
+  {
+   "text": "白鹭航运",
+   "entity": 12,
+   "variant": "short"
+  },
+  {
+   "text": "白鹭",
+   "entity": 12,
+   "variant": "short"
+  },
+  {
+   "text": "白鹭航运集团",
+   "entity": 12,
+   "variant": "suffix"
+  },
+  {
+   "text": "白鹭航云",
+   "entity": 12,
+   "variant": "typo"
+  },
+  {
+   "text": "BLHY",
+   "entity": 12,
+   "variant": "pinyin"
+  },
+  {
+   "text": "长沙松涛软件有限公司",
+   "entity": 13,
+   "variant": "full"
+  },
+  {
+   "text": "松涛软件有限公司",
+   "entity": 13,
+   "variant": "full"
+  },
+  {
+   "text": "松涛软件",
+   "entity": 13,
+   "variant": "short"
+  },
+  {
+   "text": "松涛",
+   "entity": 13,
+   "variant": "short"
+  },
+  {
+   "text": "松涛软件集团",
+   "entity": 13,
+   "variant": "suffix"
+  },
+  {
+   "text": "松涛软键",
+   "entity": 13,
+   "variant": "typo"
+  },
+  {
+   "text": "STRJ",
+   "entity": 13,
+   "variant": "pinyin"
+  },
+  {
+   "text": "重庆锦书传媒有限公司",
+   "entity": 14,
+   "variant": "full"
+  },
+  {
+   "text": "锦书传媒有限公司",
+   "entity": 14,
+   "variant": "full"
+  },
+  {
+   "text": "锦书传媒",
+   "entity": 14,
+   "variant": "short"
+  },
+  {
+   "text": "锦书",
+   "entity": 14,
+   "variant": "short"
+  },
+  {
+   "text": "锦书传媒集团",
+   "entity": 14,
+   "variant": "suffix"
+  },
+  {
+   "text": "锦书传煤",
+   "entity": 14,
+   "variant": "typo"
+  },
+  {
+   "text": "JSCM",
+   "entity": 14,
+   "variant": "pinyin"
+  },
+  {
+   "text": "合肥归朴农业有限公司",
+   "entity": 15,
+   "variant": "full"
+  },
+  {
+   "text": "归朴农业有限公司",
+   "entity": 15,
+   "variant": "full"
+  },
+  {
+   "text": "归朴农业",
+   "entity": 15,
+   "variant": "short"
+  },
+  {
+   "text": "归朴",
+   "entity": 15,
+   "variant": "short"
+  },
+  {
+   "text": "归朴农业集团",
+   "entity": 15,
+   "variant": "suffix"
+  },
+  {
+   "text": "归朴农叶",
+   "entity": 15,
+   "variant": "typo"
+  },
+  {
+   "text": "GPNY",
+   "entity": 15,
+   "variant": "pinyin"
+  },
+  {
+   "text": "济南听澜医疗有限公司",
+   "entity": 16,
+   "variant": "full"
+  },
+  {
+   "text": "听澜医疗有限公司",
+   "entity": 16,
+   "variant": "full"
+  },
+  {
+   "text": "听澜医疗",
+   "entity": 16,
+   "variant": "short"
+  },
+  {
+   "text": "听澜",
+   "entity": 16,
+   "variant": "short"
+  },
+  {
+   "text": "听澜医疗集团",
+   "entity": 16,
+   "variant": "suffix"
+  },
+  {
+   "text": "听澜医辽",
+   "entity": 16,
+   "variant": "typo"
+  },
+  {
+   "text": "TLYL",
+   "entity": 16,
+   "variant": "pinyin"
+  },
+  {
+   "text": "福州照夜光电有限公司",
+   "entity": 17,
+   "variant": "full"
+  },
+  {
+   "text": "照夜光电有限公司",
+   "entity": 17,
+   "variant": "full"
+  },
+  {
+   "text": "照夜光电",
+   "entity": 17,
+   "variant": "short"
+  },
+  {
+   "text": "照夜",
+   "entity": 17,
+   "variant": "short"
+  },
+  {
+   "text": "照夜光电集团",
+   "entity": 17,
+   "variant": "suffix"
+  },
+  {
+   "text": "照夜光店",
+   "entity": 17,
+   "variant": "typo"
+  },
+  {
+   "text": "ZYGD",
+   "entity": 17,
+   "variant": "pinyin"
+  },
+  {
+   "text": "深圳临渊资本有限公司",
+   "entity": 18,
+   "variant": "full"
+  },
+  {
+   "text": "临渊资本有限公司",
+   "entity": 18,
+   "variant": "full"
+  },
+  {
+   "text": "临渊资本",
+   "entity": 18,
+   "variant": "short"
+  },
+  {
+   "text": "临渊",
+   "entity": 18,
+   "variant": "short"
+  },
+  {
+   "text": "临渊资本集团",
+   "entity": 18,
+   "variant": "suffix"
+  },
+  {
+   "text": "临渊资夲",
+   "entity": 18,
+   "variant": "typo"
+  },
+  {
+   "text": "LYZB",
+   "entity": 18,
+   "variant": "pinyin"
+  },
+  {
+   "text": "上海既白设计有限公司",
+   "entity": 19,
+   "variant": "full"
+  },
+  {
+   "text": "既白设计有限公司",
+   "entity": 19,
+   "variant": "full"
+  },
+  {
+   "text": "既白设计",
+   "entity": 19,
+   "variant": "short"
+  },
+  {
+   "text": "既白",
+   "entity": 19,
+   "variant": "short"
+  },
+  {
+   "text": "既白设计集团",
+   "entity": 19,
+   "variant": "suffix"
+  },
+  {
+   "text": "既白设记",
+   "entity": 19,
+   "variant": "typo"
+  },
+  {
+   "text": "JBSJ",
+   "entity": 19,
+   "variant": "pinyin"
+  },
+  {
+   "text": "李建国",
+   "entity": 20,
+   "variant": "full"
+  },
+  {
+   "text": "李建囯",
+   "entity": 20,
+   "variant": "typo"
+  },
+  {
+   "text": "li jian guo",
+   "entity": 20,
+   "variant": "pinyin"
+  },
+  {
+   "text": "LJG",
+   "entity": 20,
+   "variant": "pinyin"
+  },
+  {
+   "text": "李建国教授",
+   "entity": 20,
+   "variant": "title"
+  },
+  {
+   "text": "李建国博士",
+   "entity": 20,
+   "variant": "title"
+  },
+  {
+   "text": "李建军",
+   "entity": 21,
+   "variant": "full"
+  },
+  {
+   "text": "李建君",
+   "entity": 21,
+   "variant": "typo"
+  },
+  {
+   "text": "li jian jun",
+   "entity": 21,
+   "variant": "pinyin"
+  },
+  {
+   "text": "LJJ",
+   "entity": 21,
+   "variant": "pinyin"
+  },
+  {
+   "text": "李建军教授",
+   "entity": 21,
+   "variant": "title"
+  },
+  {
+   "text": "李建军博士",
+   "entity": 21,
+   "variant": "title"
+  },
+  {
+   "text": "王晓明",
+   "entity": 22,
+   "variant": "full"
+  },
+  {
+   "text": "王晓名",
+   "entity": 22,
+   "variant": "typo"
+  },
+  {
+   "text": "wang xiao ming",
+   "entity": 22,
+   "variant": "pinyin"
+  },
+  {
+   "text": "WXM",
+   "entity": 22,
+   "variant": "pinyin"
+  },
+  {
+   "text": "王晓明教授",
+   "entity": 22,
+   "variant": "title"
+  },
+  {
+   "text": "王晓明博士",
+   "entity": 22,
+   "variant": "title"
+  },
+  {
+   "text": "王小明",
+   "entity": 23,
+   "variant": "full"
+  },
+  {
+   "text": "王小名",
+   "entity": 23,
+   "variant": "typo"
+  },
+  {
+   "text": "wang xiao ming",
+   "entity": 23,
+   "variant": "pinyin"
+  },
+  {
+   "text": "WXM",
+   "entity": 23,
+   "variant": "pinyin"
+  },
+  {
+   "text": "王小明教授",
+   "entity": 23,
+   "variant": "title"
+  },
+  {
+   "text": "王小明博士",
+   "entity": 23,
+   "variant": "title"
+  },
+  {
+   "text": "张雪梅",
+   "entity": 24,
+   "variant": "full"
+  },
+  {
+   "text": "张雪每",
+   "entity": 24,
+   "variant": "typo"
+  },
+  {
+   "text": "zhang xue mei",
+   "entity": 24,
+   "variant": "pinyin"
+  },
+  {
+   "text": "ZXM",
+   "entity": 24,
+   "variant": "pinyin"
+  },
+  {
+   "text": "张雪梅教授",
+   "entity": 24,
+   "variant": "title"
+  },
+  {
+   "text": "张雪梅博士",
+   "entity": 24,
+   "variant": "title"
+  },
+  {
+   "text": "刘子豪",
+   "entity": 25,
+   "variant": "full"
+  },
+  {
+   "text": "刘子毫",
+   "entity": 25,
+   "variant": "typo"
+  },
+  {
+   "text": "liu zi hao",
+   "entity": 25,
+   "variant": "pinyin"
+  },
+  {
+   "text": "LZH",
+   "entity": 25,
+   "variant": "pinyin"
+  },
+  {
+   "text": "刘子豪教授",
+   "entity": 25,
+   "variant": "title"
+  },
+  {
+   "text": "刘子豪博士",
+   "entity": 25,
+   "variant": "title"
+  },
+  {
+   "text": "陈思远",
+   "entity": 26,
+   "variant": "full"
+  },
+  {
+   "text": "陈思源",
+   "entity": 26,
+   "variant": "typo"
+  },
+  {
+   "text": "chen si yuan",
+   "entity": 26,
+   "variant": "pinyin"
+  },
+  {
+   "text": "CSY",
+   "entity": 26,
+   "variant": "pinyin"
+  },
+  {
+   "text": "陈思远教授",
+   "entity": 26,
+   "variant": "title"
+  },
+  {
+   "text": "陈思远博士",
+   "entity": 26,
+   "variant": "title"
+  },
+  {
+   "text": "杨柳青",
+   "entity": 27,
+   "variant": "full"
+  },
+  {
+   "text": "杨柳清",
+   "entity": 27,
+   "variant": "typo"
+  },
+  {
+   "text": "yang liu qing",
+   "entity": 27,
+   "variant": "pinyin"
+  },
+  {
+   "text": "YLQ",
+   "entity": 27,
+   "variant": "pinyin"
+  },
+  {
+   "text": "杨柳青教授",
+   "entity": 27,
+   "variant": "title"
+  },
+  {
+   "text": "杨柳青博士",
+   "entity": 27,
+   "variant": "title"
+  },
+  {
+   "text": "周文博",
+   "entity": 28,
+   "variant": "full"
+  },
+  {
+   "text": "周文搏",
+   "entity": 28,
+   "variant": "typo"
+  },
+  {
+   "text": "zhou wen bo",
+   "entity": 28,
+   "variant": "pinyin"
+  },
+  {
+   "text": "ZWB",
+   "entity": 28,
+   "variant": "pinyin"
+  },
+  {
+   "text": "周文博教授",
+   "entity": 28,
+   "variant": "title"
+  },
+  {
+   "text": "周文博博士",
+   "entity": 28,
+   "variant": "title"
+  },
+  {
+   "text": "吴海燕",
+   "entity": 29,
+   "variant": "full"
+  },
+  {
+   "text": "吴海艳",
+   "entity": 29,
+   "variant": "typo"
+  },
+  {
+   "text": "wu hai yan",
+   "entity": 29,
+   "variant": "pinyin"
+  },
+  {
+   "text": "WHY",
+   "entity": 29,
+   "variant": "pinyin"
+  },
+  {
+   "text": "吴海燕教授",
+   "entity": 29,
+   "variant": "title"
+  },
+  {
+   "text": "吴海燕博士",
+   "entity": 29,
+   "variant": "title"
+  },
+  {
+   "text": "郑天宇",
+   "entity": 30,
+   "variant": "full"
+  },
+  {
+   "text": "郑天雨",
+   "entity": 30,
+   "variant": "typo"
+  },
+  {
+   "text": "zheng tian yu",
+   "entity": 30,
+   "variant": "pinyin"
+  },
+  {
+   "text": "ZTY",
+   "entity": 30,
+   "variant": "pinyin"
+  },
+  {
+   "text": "郑天宇教授",
+   "entity": 30,
+   "variant": "title"
+  },
+  {
+   "text": "郑天宇博士",
+   "entity": 30,
+   "variant": "title"
+  },
+  {
+   "text": "孙丽华",
+   "entity": 31,
+   "variant": "full"
+  },
+  {
+   "text": "孙丽花",
+   "entity": 31,
+   "variant": "typo"
+  },
+  {
+   "text": "sun li hua",
+   "entity": 31,
+   "variant": "pinyin"
+  },
+  {
+   "text": "SLH",
+   "entity": 31,
+   "variant": "pinyin"
+  },
+  {
+   "text": "孙丽华教授",
+   "entity": 31,
+   "variant": "title"
+  },
+  {
+   "text": "孙丽华博士",
+   "entity": 31,
+   "variant": "title"
+  },
+  {
+   "text": "马俊杰",
+   "entity": 32,
+   "variant": "full"
+  },
+  {
+   "text": "马俊桀",
+   "entity": 32,
+   "variant": "typo"
+  },
+  {
+   "text": "ma jun jie",
+   "entity": 32,
+   "variant": "pinyin"
+  },
+  {
+   "text": "MJJ",
+   "entity": 32,
+   "variant": "pinyin"
+  },
+  {
+   "text": "马俊杰教授",
+   "entity": 32,
+   "variant": "title"
+  },
+  {
+   "text": "马俊杰博士",
+   "entity": 32,
+   "variant": "title"
+  },
+  {
+   "text": "胡晓东",
+   "entity": 33,
+   "variant": "full"
+  },
+  {
+   "text": "胡晓冬",
+   "entity": 33,
+   "variant": "typo"
+  },
+  {
+   "text": "hu xiao dong",
+   "entity": 33,
+   "variant": "pinyin"
+  },
+  {
+   "text": "HXD",
+   "entity": 33,
+   "variant": "pinyin"
+  },
+  {
+   "text": "胡晓东教授",
+   "entity": 33,
+   "variant": "title"
+  },
+  {
+   "text": "胡晓东博士",
+   "entity": 33,
+   "variant": "title"
+  },
+  {
+   "text": "郭子睿",
+   "entity": 34,
+   "variant": "full"
+  },
+  {
+   "text": "郭子瑞",
+   "entity": 34,
+   "variant": "typo"
+  },
+  {
+   "text": "guo zi rui",
+   "entity": 34,
+   "variant": "pinyin"
+  },
+  {
+   "text": "GZR",
+   "entity": 34,
+   "variant": "pinyin"
+  },
+  {
+   "text": "郭子睿教授",
+   "entity": 34,
+   "variant": "title"
+  },
+  {
+   "text": "郭子睿博士",
+   "entity": 34,
+   "variant": "title"
+  },
+  {
+   "text": "何佳怡",
+   "entity": 35,
+   "variant": "full"
+  },
+  {
+   "text": "何佳宜",
+   "entity": 35,
+   "variant": "typo"
+  },
+  {
+   "text": "he jia yi",
+   "entity": 35,
+   "variant": "pinyin"
+  },
+  {
+   "text": "HJY",
+   "entity": 35,
+   "variant": "pinyin"
+  },
+  {
+   "text": "何佳怡教授",
+   "entity": 35,
+   "variant": "title"
+  },
+  {
+   "text": "何佳怡博士",
+   "entity": 35,
+   "variant": "title"
+  },
+  {
+   "text": "澜江大学",
+   "entity": 36,
+   "variant": "full"
+  },
+  {
+   "text": "澜大",
+   "entity": 36,
+   "variant": "short"
+  },
+  {
+   "text": "澜江太学",
+   "entity": 36,
+   "variant": "typo"
+  },
+  {
+   "text": "lan jiang da xue",
+   "entity": 36,
+   "variant": "pinyin"
+  },
+  {
+   "text": "LJDX",
+   "entity": 36,
+   "variant": "pinyin"
+  },
+  {
+   "text": "澜江学院",
+   "entity": 37,
+   "variant": "full"
+  },
+  {
+   "text": "澜院",
+   "entity": 37,
+   "variant": "short"
+  },
+  {
+   "text": "澜江学远",
+   "entity": 37,
+   "variant": "typo"
+  },
+  {
+   "text": "lan jiang xue yuan",
+   "entity": 37,
+   "variant": "pinyin"
+  },
+  {
+   "text": "LJXY",
+   "entity": 37,
+   "variant": "pinyin"
+  },
+  {
+   "text": "望舒理工大学",
+   "entity": 38,
+   "variant": "full"
+  },
+  {
+   "text": "望理工",
+   "entity": 38,
+   "variant": "short"
+  },
+  {
+   "text": "望舒理工太学",
+   "entity": 38,
+   "variant": "typo"
+  },
+  {
+   "text": "wang shu li gong da xue",
+   "entity": 38,
+   "variant": "pinyin"
+  },
+  {
+   "text": "WSLGDX",
+   "entity": 38,
+   "variant": "pinyin"
+  },
+  {
+   "text": "青禾市第一人民医院",
+   "entity": 39,
+   "variant": "full"
+  },
+  {
+   "text": "青禾一院",
+   "entity": 39,
+   "variant": "short"
+  },
+  {
+   "text": "青禾市第一人民医远",
+   "entity": 39,
+   "variant": "typo"
+  },
+  {
+   "text": "qing he shi di yi ren min yi yuan",
+   "entity": 39,
+   "variant": "pinyin"
+  },
+  {
+   "text": "QHSDYRMYY",
+   "entity": 39,
+   "variant": "pinyin"
+  },
+  {
+   "text": "沧海市",
+   "entity": 40,
+   "variant": "full"
+  },
+  {
+   "text": "沧海",
+   "entity": 40,
+   "variant": "short"
+  },
+  {
+   "text": "沧每市",
+   "entity": 40,
+   "variant": "typo"
+  },
+  {
+   "text": "cang hai shi",
+   "entity": 40,
+   "variant": "pinyin"
+  },
+  {
+   "text": "CHS",
+   "entity": 40,
+   "variant": "pinyin"
+  },
+  {
+   "text": "栖凤山风景区",
+   "entity": 41,
+   "variant": "full"
+  },
+  {
+   "text": "栖凤山",
+   "entity": 41,
+   "variant": "short"
+  },
+  {
+   "text": "栖凤山风景欧",
+   "entity": 41,
+   "variant": "typo"
+  },
+  {
+   "text": "qi feng shan feng jing qu",
+   "entity": 41,
+   "variant": "pinyin"
+  },
+  {
+   "text": "QFSFJQ",
+   "entity": 41,
+   "variant": "pinyin"
+  },
+  {
+   "text": "松涛研究院",
+   "entity": 42,
+   "variant": "full"
+  },
+  {
+   "text": "松研院",
+   "entity": 42,
+   "variant": "short"
+  },
+  {
+   "text": "松涛研究远",
+   "entity": 42,
+   "variant": "typo"
+  },
+  {
+   "text": "song tao yan jiu yuan",
+   "entity": 42,
+   "variant": "pinyin"
+  },
+  {
+   "text": "STYJY",
+   "entity": 42,
+   "variant": "pinyin"
+  },
+  {
+   "text": "锦书出版社",
+   "entity": 43,
+   "variant": "full"
+  },
+  {
+   "text": "锦书社",
+   "entity": 43,
+   "variant": "short"
+  },
+  {
+   "text": "锦书出版杜",
+   "entity": 43,
+   "variant": "typo"
+  },
+  {
+   "text": "jin shu chu ban she",
+   "entity": 43,
+   "variant": "pinyin"
+  },
+  {
+   "text": "JSCBS",
+   "entity": 43,
+   "variant": "pinyin"
+  },
+  {
+   "text": "归朴县",
+   "entity": 44,
+   "variant": "full"
+  },
+  {
+   "text": "归朴",
+   "entity": 44,
+   "variant": "short"
+  },
+  {
+   "text": "归朴悬",
+   "entity": 44,
+   "variant": "typo"
+  },
+  {
+   "text": "gui pu xian",
+   "entity": 44,
+   "variant": "pinyin"
+  },
+  {
+   "text": "GPX",
+   "entity": 44,
+   "variant": "pinyin"
+  },
+  {
+   "text": "听澜湖",
+   "entity": 45,
+   "variant": "full"
+  },
+  {
+   "text": "听澜",
+   "entity": 45,
+   "variant": "short"
+  },
+  {
+   "text": "听澜胡",
+   "entity": 45,
+   "variant": "typo"
+  },
+  {
+   "text": "ting lan hu",
+   "entity": 45,
+   "variant": "pinyin"
+  },
+  {
+   "text": "TLH",
+   "entity": 45,
+   "variant": "pinyin"
+  },
+  {
+   "text": "照夜塔",
+   "entity": 46,
+   "variant": "full"
+  },
+  {
+   "text": "照夜",
+   "entity": 46,
+   "variant": "short"
+  },
+  {
+   "text": "照夜搭",
+   "entity": 46,
+   "variant": "typo"
+  },
+  {
+   "text": "zhao ye ta",
+   "entity": 46,
+   "variant": "pinyin"
+  },
+  {
+   "text": "ZYT",
+   "entity": 46,
+   "variant": "pinyin"
+  },
+  {
+   "text": "临渊港",
+   "entity": 47,
+   "variant": "full"
+  },
+  {
+   "text": "临渊",
+   "entity": 47,
+   "variant": "short"
+  },
+  {
+   "text": "临渊巷",
+   "entity": 47,
+   "variant": "typo"
+  },
+  {
+   "text": "lin yuan gang",
+   "entity": 47,
+   "variant": "pinyin"
+  },
+  {
+   "text": "LYG",
+   "entity": 47,
+   "variant": "pinyin"
+  },
+  {
+   "text": "既白美术馆",
+   "entity": 48,
+   "variant": "full"
+  },
+  {
+   "text": "既白馆",
+   "entity": 48,
+   "variant": "short"
+  },
+  {
+   "text": "既白美术管",
+   "entity": 48,
+   "variant": "typo"
+  },
+  {
+   "text": "ji bai mei shu guan",
+   "entity": 48,
+   "variant": "pinyin"
+  },
+  {
+   "text": "JBMSG",
+   "entity": 48,
+   "variant": "pinyin"
+  },
+  {
+   "text": "星野天文台",
+   "entity": 49,
+   "variant": "full"
+  },
+  {
+   "text": "星野台",
+   "entity": 49,
+   "variant": "short"
+  },
+  {
+   "text": "星野天文抬",
+   "entity": 49,
+   "variant": "typo"
+  },
+  {
+   "text": "xing ye tian wen tai",
+   "entity": 49,
+   "variant": "pinyin"
+  },
+  {
+   "text": "XYTWT",
+   "entity": 49,
+   "variant": "pinyin"
+  },
+  {
+   "text": "云杉国家森林公园",
+   "entity": 50,
+   "variant": "full"
+  },
+  {
+   "text": "云杉公园",
+   "entity": 50,
+   "variant": "short"
+  },
+  {
+   "text": "云杉国家森林公远",
+   "entity": 50,
+   "variant": "typo"
+  },
+  {
+   "text": "yun shan guo jia sen lin gong yuan",
+   "entity": 50,
+   "variant": "pinyin"
+  },
+  {
+   "text": "YSGJSLGY",
+   "entity": 50,
+   "variant": "pinyin"
+  },
+  {
+   "text": "白鹭洲湿地公园",
+   "entity": 51,
+   "variant": "full"
+  },
+  {
+   "text": "白鹭洲",
+   "entity": 51,
+   "variant": "short"
+  },
+  {
+   "text": "白鹭洲湿地公远",
+   "entity": 51,
+   "variant": "typo"
+  },
+  {
+   "text": "bai lu zhou shi di gong yuan",
+   "entity": 51,
+   "variant": "pinyin"
+  },
+  {
+   "text": "BLZSDGY",
+   "entity": 51,
+   "variant": "pinyin"
+  }
+ ]
+}
